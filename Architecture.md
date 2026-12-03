@@ -15,6 +15,11 @@ reference links. Missing parts, lists of questions and links that do not exist a
 the entry is complete. Drafts last 30 days. Images are downloaded and kept with the entry; only public addresses are
 fetched.
 
+### Pictures
+
+An entry's picture is in Luna Visia; Eurekia keeps its public address. A stored entry without one answers with an
+`image_hint`, and the assistant generates it and calls `update_entry_image`.
+
 ### Search
 
 An entry is split at its headings into passages of up to 1,200 characters. Words work at once; a background worker

@@ -8,5 +8,6 @@
 | `search` | Find passages by meaning and words |
 | `read_entry`, `list_entries` | Read one, or browse |
 | `update_entry` | Append to, edit or retag an entry |
+| `update_entry_image` | Give an entry its picture, stored in Luna Visia |
 | `delete_entry` | Delete one for good |
 | `get_ui_link` | The page's address |

@@ -14,6 +14,7 @@ lets you read it or find anything in it, in the app or from the next chat.
   reference links. **Summaries** hold the key points only.
 - **Search** by meaning and by words, ranked together.
 - **Reading:** every subtopic is a card that opens and closes, with adjustable text size.
+- **Pictures:** each entry has one, kept in Luna Visia; **Draw a picture** has Luna Sentia's image model draw it.
 
 In this wiki: [Getting Started](https://github.com/pranjallk1995/Luna_Eurekia/wiki/Getting-Started),
 [Architecture](https://github.com/pranjallk1995/Luna_Eurekia/wiki/Architecture),

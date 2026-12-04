@@ -18,7 +18,10 @@ fetched.
 ### Pictures
 
 An entry's picture is in Luna Visia; Eurekia keeps its public address. A stored entry without one answers with an
-`image_hint`, and the assistant generates it and calls `update_entry_image`.
+`image_hint`, and the assistant generates it and calls `update_entry_image`. An assistant that cannot generate
+images calls `draw_entry_image`, and the reader has a **Draw a picture** button, with an optional scene: Luna Sentia's
+image model draws it on this machine (Sentia 2.3.0 or later), in the look every entry's picture shares, and it is
+stored in Visia tagged "luna eurekia". `SENTIA_IMAGEGEN_URL` blank turns this off.
 
 ### Search
 
